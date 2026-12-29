@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+synthetic/results/
+sensitivity/cohort_*/**/*.csv.gz
+sensitivity/cohort_*/run_manifest.json
+sensitivity/cohort_*/*.log
+analysis/data/*_reference_checkpoints.csv.gz

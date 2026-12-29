@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib>=3.7
+threadpoolctl
+wfdb
+mne

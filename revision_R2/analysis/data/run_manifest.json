@@ -1,0 +1,12 @@
+{
+  "fig6_replicates": 20,
+  "full_fig6": true,
+  "full_table": true,
+  "fig6_n_conditions": 92,
+  "fig6_n_fits": 1840,
+  "table_n_fits": 200,
+  "elapsed_seconds": 214.66960620880127,
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "source_tree": "5539ae1fe07b2038e8b2fd2e06ccad54f2d2ca0d"
+}

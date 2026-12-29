@@ -26,3 +26,7 @@ Both parts retain the revised rate-based variance-response ratio \(R_A\) and the
 The empirical part contains four representative examples: [uterine EHG](empirical/01_uterine_ehg/README.md), [seizure EEG](empirical/02_seizure_eeg/README.md), [freezing of gait](empirical/03_freezing_of_gait/README.md), and [push-up motion](empirical/04_pushup/README.md). It also contains archived EHG and seizure EEG cohort summary tables and source scripts. The full cohorts were not rerun here; see the cohort guides for the archived-summary route and its limits. The representative FoG and push-up examples do not establish population-wide mechanisms.
 
 Didier, the original push-up recording owner, authorized publication; the complete push-up example is included. No specific data license has been assigned. The reproduction repository has no approved software license yet; the MIT license of `nndr-toolkit` does not automatically license this separate archive. `CITATION.cff` identifies the manuscript and repository without claiming an unissued software version or DOI.
+
+## Second manuscript revision
+
+See [revision_R2/README.md](revision_R2/README.md) for the second manuscript revision reproduction resources.

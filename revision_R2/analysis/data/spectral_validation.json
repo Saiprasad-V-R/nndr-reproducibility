@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "EHG",
+    "n_positive_factor_rows": 116443,
+    "max_relative_Kc_residual": 4.1092018676636144e-11,
+    "median_relative_Kc_residual": 6.661338147750939e-16
+  },
+  {
+    "dataset": "EEG",
+    "n_positive_factor_rows": 43398,
+    "max_relative_Kc_residual": 2.6567636979279996e-11,
+    "median_relative_Kc_residual": 2.220446049250313e-16
+  }
+]
